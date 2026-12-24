@@ -66,7 +66,7 @@ paragraph, or drop a component to fit.
 - Quotes: only the exact short quotes the map marks "read at source", in double quotes, attributed.
   Anything the map marks reported is paraphrased and labelled "reported" or "as widely
   summarised"; never put reported text in quotation marks.
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. No Chinese terms needed on these pages.
 - No AI tools, prompts or AI workflows anywhere: marketing fundamentals only. AI is the seam to
   learn-ai-marketing-with-phoebe.
